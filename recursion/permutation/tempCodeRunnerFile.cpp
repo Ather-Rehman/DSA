@@ -1,0 +1,1 @@
+isRepeat[arr[i]+10] = 0;
